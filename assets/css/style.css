@@ -1,0 +1,51 @@
+*{
+    padding:0;
+    margin: 0;
+    box-sizing: border-box;
+}
+/* justify-content is used to move items left, right, center, or add space between them.It works on main axis */
+/* 1. justify-content: flex-start: Items start from left side */
+/* No extra space in front
+ Default behavior */
+
+ /* 2. justify-content: flex-end
+=> Items move to right side
+=>Space comes on left */
+
+/* 3. justify-content: center;
+=>Items come in center
+=>Equal space left & right */
+
+/* 4. justify-content: space-around;
+=>Equal space around each item
+=>Space on both sides of items
+=>Edge space is smaller */
+
+/* 5. justify-content: space-between;
+=> Space only between items
+=> First item at start
+=> Last item at end
+=> No space at edges
+
+6. justify-content: space-evenly;
+=> Equal space everywhere */
+
+.row{
+    display: flex;
+    /* justify-content: flex-start; */    
+        /* justify-content: flex-end; */
+        /* justify-content:center; */
+        /* justify-content:space-around; */
+        /* justify-content: space-between; */
+        justify-content: space-evenly;
+        
+}
+
+.item{
+    background-color: blueviolet;
+    padding: 10px;
+    border: 2px solid black;
+}
+
+
+
